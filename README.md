@@ -1,25 +1,20 @@
-# eyyzhushou
-电商客服快捷回复工具 - 千牛/拼多多/抖店/微信客服效率助手
-# 易歪歪客服助手 (EYY Customer Service Assistant)
+# 网络加速助手 · 使用与生活指南
 
-电商客服效率工具，永久免费，5 万客服的选择。
+原创中文指南：流媒体观看技巧、在线购物、旅行网络准备与生活技巧。
 
-## 功能
+## 本站
+- [网络加速助手](https://eyyzhushou.net/) —— 流媒体观看、在线购物、视频会议、旅行出行等生活与网络技巧指南
 
-- 一键快捷回复
-- 关键词搜索
-- 团队云同步
-- 多平台适配
+## 相关内容
+- 家庭旅行打包清单与行程规划技巧
+- 海外流媒体账号与家庭共享指南
+- 直播平台观看指南：Twitch与YouTube直播设置
+- 海外在线购物支付指南
 
-## 支持平台
+## 友情推荐
+- [快连知识库](https://ncjsub.com/) —— 网络优化、游戏加速、流媒体观看指南
+- [QuickQ 网络加速](https://qsl6.com/) —— 路由器 QoS、WiFi 优化、测速诊断指南
+- [快喵 Windows 网络工具](https://kuamiao01.com/) —— Windows 网络诊断、DNS 优化与桌面效率
 
-- [千牛](https://eyyzhushou.net/for-qianniu.html) - 淘宝/天猫客服
-- [拼多多](https://eyyzhushou.net/for-pinduoduo.html) - 拼多多客服
-- [抖店](https://eyyzhushou.net/for-doudian.html) - 抖音小店客服
-- [微信](https://eyyzhushou.net/for-wechat.html) - 微信客服
-
-## 下载
-
-[立即下载易歪歪客服助手](https://eyyzhushou.net/download.html)
-
-官方网站：https://eyyzhushou.net/
+## 关于
+纯静态导航与文章索引页，持续更新原创中文指南。
